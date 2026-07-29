@@ -180,11 +180,10 @@ asyncio.run(publish())
 
 ## ⚠️ 注意事项
 
-1. **API Key 安全** — 请勿将包含真实 API Key 的代码公开提交到 GitHub。使用环境变量或 `.env` 文件管理密钥。
-2. **浏览器扩展要求** — 你的电脑需要安装并运行 [MultiPost 浏览器扩展](https://multipost.app)，且已登录目标平台的账号。
-3. **首次运行** — 必须先执行 `--login-only` 完成一次手动登录，之后会记住登录状态。
-4. **页面变更风险** — 如果 multipost.app 页面改版导致按钮选择器失效，脚本内置了基于关键词扫描的备用方案。
-5. **网络要求** — 脚本需要能访问 `api.multipost.app` 和 `multipost.app`。
+1. **浏览器扩展要求** — 你的电脑需要安装并运行 [MultiPost 浏览器扩展](https://multipost.app)，且已登录目标平台的账号。
+2. **首次运行** — 必须先执行 `--login-only` 完成一次手动登录，之后会记住登录状态。
+3. **页面变更风险** — 如果 multipost.app 页面改版导致按钮选择器失效，脚本内置了基于关键词扫描的备用方案。
+4. **网络要求** — 脚本需要能访问 `api.multipost.app` 和 `multipost.app`。
 
 ## 📄 License
 
